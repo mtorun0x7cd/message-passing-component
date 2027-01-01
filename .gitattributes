@@ -1,0 +1,29 @@
+# SPDX-FileCopyrightText: 2026 Mert Torun
+# SPDX-License-Identifier: MIT
+
+# Let Git detect text vs. binary and normalise line endings on commit.
+* text=auto eol=lf
+
+# Scripts.
+*.sh           text eol=lf
+
+# Documentation and tooling dotfiles.
+*.md           text eol=lf
+*.txt          text eol=lf
+*.cff          text eol=lf
+*.yml          text eol=lf
+*.toml         text eol=lf
+*.jsonc        text eol=lf
+*.svg          text eol=lf
+.editorconfig  text eol=lf
+.gitignore     text eol=lf
+.gitattributes text eol=lf
+NOTICE         text eol=lf
+
+# The sources are stored byte for byte as submitted, CRLF and LF line endings
+# alike; Git must not normalise them. This rule comes last so that it overrides
+# the rule for *.txt above, which would otherwise match CMakeLists.txt.
+src/** -text
+
+# Binary assets.
+*.png  binary

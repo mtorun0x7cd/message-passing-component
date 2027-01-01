@@ -1,0 +1,36 @@
+cff-version: 1.2.0
+title: "Message Passing Component (MPC)"
+message: >-
+  If you refer to this project, please cite it using the metadata below. Mert
+  Torun was one of the six members of the team and keeps this archive.
+type: software
+abstract: >-
+  A message passing middleware component in C++17: an Init Unit reads the
+  channel configuration from a JSON file and creates the channels, a Connect
+  Unit keeps the pool of channels and registers senders and receivers by
+  number, and each channel holds its own FIFO message queue of configurable
+  slot count and slot length, a log file with a bounded number of entries, and
+  a polling and a blocking receive. Developed by a student team of six in the
+  course Qualitätsgesteuerter Entwurf komplexer Softwaresysteme at TH Köln,
+  winter semester 2023/24, in five Scrum sprints. The sources carry known
+  defects, which the README lists.
+authors:
+  - name: "Student team of the course Qualitätsgesteuerter Entwurf komplexer Softwaresysteme, TH Köln, winter semester 2023/24"
+  - given-names: Mert
+    family-names: Torun
+    email: info@mtorun0x7cd.com
+    affiliation: Technische Hochschule Köln
+    orcid: "https://orcid.org/0009-0003-7932-9043"
+repository-code: "https://github.com/mtorun0x7cd/message-passing-component"
+url: "https://github.com/mtorun0x7cd/message-passing-component"
+keywords:
+  - message-passing
+  - message-queue
+  - middleware
+  - cpp17
+  - concurrency
+  - design-patterns
+  - student-project
+# No license key: this repository gives no licence for the sources, and the MIT
+# License covers only the files written in 2026; NOTICE maps each path to its
+# terms.

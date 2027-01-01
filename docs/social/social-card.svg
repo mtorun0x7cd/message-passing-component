@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  SPDX-FileCopyrightText: 2026 Mert Torun
+  SPDX-License-Identifier: MIT
+
+  Social card of this repository, 1280 x 640. render.sh writes social-card.png
+  from this file.
+-->
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="640" viewBox="0 0 1280 640" role="img" aria-labelledby="card-title card-desc">
+  <title id="card-title">MPC</title>
+  <desc id="card-desc">Message Passing Component: message passing middleware in C++17. github.com/mtorun0x7cd/message-passing-component</desc>
+  <rect width="1280" height="640" fill="#FFFFFF"/>
+  <rect x="0" y="0" width="24" height="640" fill="#2563EB"/>
+  <g font-family="Inter, Helvetica, Arial, sans-serif">
+    <text x="112" y="276" font-size="76" font-weight="700" fill="#0F172A">Message Passing Component</text>
+    <text x="112" y="372" font-size="40" font-weight="400" fill="#475569">Message passing middleware in C++17</text>
+    <text x="112" y="444" font-size="40" font-weight="500" fill="#1D4ED8">github.com/mtorun0x7cd/message-passing-component</text>
+  </g>
+</svg>

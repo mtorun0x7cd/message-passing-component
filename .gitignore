@@ -1,0 +1,21 @@
+# SPDX-FileCopyrightText: 2026 Mert Torun
+# SPDX-License-Identifier: MIT
+
+# Build artifacts are isolated under .tmp.nosync/ (the .nosync suffix keeps iCloud
+# from syncing them) and are never committed.
+.tmp.nosync/
+*.nosync
+
+# The build directory of CLion, where the project kept its build and the log
+# files the program writes into its working directory.
+cmake-build-*/
+
+# OS files
+.DS_Store
+._*
+Thumbs.db
+
+# Editors
+.idea/
+.vscode/
+*.swp

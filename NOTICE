@@ -1,0 +1,86 @@
+NOTICE
+
+Message Passing Component (MPC): archived team project of the course
+Qualitätsgesteuerter Entwurf komplexer Softwaresysteme, TH Köln (Technische
+Hochschule Köln), winter semester 2023/24.
+
+This file states the terms of each part of the repository, the code of third
+parties the sources rely on or take lines from, and the edits made to the
+files taken over.
+
+
+1. Terms by path
+
+  src/                          No licence. Made by the student team of six of
+                                the course in 2023 and 2024, of whom Mert
+                                Torun was one. The files state no licence and
+                                no author. A few lines in two of them follow
+                                an example of a third party; see section 2.
+
+The copyright in these files lies with those who wrote them. This repository
+gives no licence for them, so the SPDX License List has no identifier for them;
+what the law itself permits stays permitted.
+
+  README.md, SECURITY.md,       MIT License, LICENSES/MIT.txt. Written in 2026
+  CONTRIBUTING.md, NOTICE,      for this repository; not part of the
+  CITATION.cff, .editorconfig,  submission. Copyright 2026 Mert Torun. The
+  .gitattributes, .gitignore,   licence covers these files and no others.
+  .gitleaks.toml,
+  .markdownlint.jsonc,
+  .github/, .githooks/,
+  docs/social/
+
+  LICENSES/MIT.txt              The text of that licence, with the copyright
+                                line for the files of the group above.
+
+The other five members of the team are not named in this repository, because
+that is for each of them to decide. A member who wants to be named, objects to
+the publication or wants a part removed can write to Mert Torun;
+https://mtorun0x7cd.com/contact says how.
+
+
+2. Code of third parties
+
+The sources include one library that is not part of this repository and keeps
+its own licence:
+
+  nlohmann/json.hpp   JSON for Modern C++ by Niels Lohmann,
+                      https://github.com/nlohmann/json, MIT License
+                      (SPDX: MIT). The submission carried a copy of version
+                      3.11.3 in a folder nlohmann/, which is not taken over;
+                      CMakeLists.txt asks for it as the CMake package
+                      nlohmann_json.
+
+A few lines of the sources follow the example on the reference page of
+std::thread::join at cplusplus.com,
+https://cplusplus.com/reference/thread/thread/join/, read on 2027-01-01:
+
+  src/Channel/test codes.cpp    the comment line "example for thread::join",
+                                the three include lines with their comments,
+                                and, in the commented-out main(), the three
+                                output lines "Spawning 3 threads...",
+                                "Done spawning threads. Now waiting for them
+                                to join:" and "All threads joined!" around
+                                the calls to join().
+  src/main.cpp                  the same output lines, commented out, in
+                                main() around the calls to join(), the first
+                                of them changed to "Spawning 2 threads...".
+
+The page states no licence for its examples; its footer reads
+"© cplusplus.com, 2000-2026 - All rights reserved".
+
+
+3. Edits to the files taken over
+
+src/
+  The sources of the submission, which stood in a folder SOURCE inside a zip
+  archive, together with the build output of the IDE (cmake-build-debug/),
+  its project settings (.idea/), the copy of the JSON library (nlohmann/), a
+  .DS_Store file and the resource forks of the archive (__MACOSX/). Only the
+  23 source, header, build and configuration files are taken over, each byte
+  for byte, line endings included; the rest is left out. The build output and
+  the project settings carry the name of a user account on a machine of the
+  project.
+
+  The files contain no names, matriculation numbers or e-mail addresses, so
+  no line of them is changed.

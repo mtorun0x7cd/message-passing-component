@@ -1,0 +1,14 @@
+{
+    "Channel": [
+        {
+            "ChannelID": 0,
+            "slotCount": 1000,
+            "slotLength": 1000
+        },
+        {
+            "ChannelID": 1,
+            "slotCount": 1000,
+            "slotLength": 1000
+        }
+    ]
+}
